@@ -1,0 +1,6 @@
+{
+  "name": "AnimeFlow",
+  "description": "پخش آنلاین رایگان انیمه با سرعت بالا و بهینه برای مصرف اینترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
